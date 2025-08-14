@@ -1,0 +1,35 @@
+body{
+    background: linear-gradient(to right, #e7e6e7d5,#f9f2f7e7, #e7e6e7d5); 
+   
+}
+
+.container{     
+    color: rgb(24, 24, 24);
+    
+    text-align: center;
+
+
+}
+.mbr-text{
+
+ margin-left: 17%;
+
+}
+
+
+
+.btn {
+    background-color: #000000ad;
+    border-radius: 20px;
+}
+
+/*texto pequeno*/
+
+.card-body{
+       background: linear-gradient(to right, #e7e6e7d5,#f9f2f7e7, #e7e6e7d5); 
+}
+
+.col-md-4{
+    background: linear-gradient(to right, #e7e6e7d5,#f9f2f7e7, #e7e6e7d5); 
+}
+
